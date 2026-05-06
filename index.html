@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APTC Form 102 & Treasury Challan</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-layout">
+        <nav class="no-print">
+            <div style="font-weight: bold; color: #1e40af; font-size: 1.2rem;">
+                APTC Form 102 & Treasury Challan
+            </div>
+            <button class="print-btn" onclick="printForm()">
+                Print Full Document
+            </button>
+        </nav>
+
+        <div class="multi-page-container">
+            <!-- Page 1 -->
+            <div class="paper-form page-break">
+                <div style="text-align: center; margin-bottom: 5px;">
+                    <div style="font-size: 0.6rem;">G.P.P. K 120A/37(2001-02) 2,50,000x2 02.</div>
+                    <div style="font-weight: bold; font-size: 1rem;">ఆంధ్రప్రదేశ్ ఖజానా నియమావళి నమూనా APTC FORM - 102
+                    </div>
+                    <div style="font-weight: bold; font-size: 0.9rem;">సహాయక గ్రాంట్ల బిల్లు (GRANT - IN - AID BILL)
+                    </div>
+                    <div
+                        style="margin-top: 5px; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                        For the Month & Year
+                        <div class="form-box month-year-digits">
+                            <input type="text" maxlength="1">
+                            <input type="text" maxlength="1">
+                        </div>
+                        <div style="width: 5px;"></div>
+                        <div class="form-box month-year-digits">
+                            <input type="text" maxlength="1">
+                            <input type="text" maxlength="1">
+                            <input type="text" maxlength="1">
+                            <input type="text" maxlength="1">
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 5px;">
+                    <div style="flex: 1; font-size: 0.8rem; white-space: nowrap;">
+                        <div style="margin-bottom: 5px;">
+                            జిల్లా / Dist. <input class="dotted-field" style="min-width: 180px;">
+                        </div>
+                        <div style="display: flex; align-items: baseline;">
+                            <span>కార్యాలయ చిత్తు నెంబరు / D.D.O's T.B.R. No. &nbsp;</span>
+                            <input class="dotted-field" style="min-width: 180px;">
+                        </div>
+                    </div>
+                    <div style="border: 1px solid black; padding: 2px 5px; width: 220px;">
+                        <div style="font-size: 0.55rem; text-align: right; margin-bottom: 2px;">(For Treasury Use Only)
+                        </div>
+                        <div
+                            style="border-bottom: 1px solid black; padding-bottom: 2px; margin-bottom: 2px; font-size: 0.7rem; display: flex; align-items: flex-end;">
+                            <span style="white-space: nowrap; margin-right: 5px;">Date:</span>
+                            <input class="dotted-field" style="flex: 1; height: 14px; font-size: 0.7rem;">
+                        </div>
+                        <div style="font-size: 0.7rem; display: flex; align-items: flex-end;">
+                            <span style="white-space: nowrap; margin-right: 5px;">Trans ID:</span>
+                            <input class="dotted-field" style="flex: 1; height: 14px; font-size: 0.7rem;">
+                        </div>
+                    </div>
+                </div>
+
+                <div style="border-bottom: 1px solid black; margin: 8px 0;"></div>
+
+                <div style="display: flex; margin-top: 5px; width: 100%;">
+                    <div style="flex: 1; padding-right: 15px;">
+                        <div style="display: flex; flex-direction: column; gap: 18px;">
+                            <div style="font-size: 0.75rem; display: flex; align-items: center;">
+                                <span style="min-width: 140px;">TREASURY/PAO CODE:</span>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="7">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                            <div style="font-size: 0.75rem; display: flex; align-items: center;">
+                                <span style="min-width: 140px;">DDO Code:</span>
+                                <input
+                                    style="border: 1px solid black; padding: 2px 5px; width: 180px; height: 22px; background: white;"
+                                    value="2703-2403-002">
+                            </div>
+                            <div style="font-size: 0.75rem; display: flex; align-items: center;">
+                                <span style="min-width: 140px;">DDO Designation:</span>
+                                <input class="dotted-field" style="flex: 1;">
+                            </div>
+                            <div style="font-size: 0.75rem; display: flex; align-items: center;">
+                                <span style="min-width: 140px;">DDO Office Name:</span>
+                                <input class="dotted-field" style="flex: 1;" value="APTWREI Society">
+                            </div>
+                            <div style="font-size: 0.75rem; display: flex; align-items: center;">
+                                <span style="min-width: 140px;">Bank Branch Code:</span>
+                                <input
+                                    style="border: 1px solid black; padding: 2px 5px; width: 180px; height: 22px; background: white;">
+                            </div>
+                            <div style="font-size: 0.75rem; display: flex; align-items: center;">
+                                <span style="min-width: 140px;">Bank Branch Name:</span>
+                                <input class="dotted-field" style="flex: 1;">
+                            </div>
+                        </div>
+                    </div>
+                    <div style="border-left: 1px solid black;"></div>
+                    <div style="flex: 1; padding-left: 15px;">
+                        <div class="head-account-section">
+                            <!-- Major Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">పెద్ద పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="5">
+                                </div>
+                            </div>
+                            <!-- Sub Major Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">ఉప పెద్ద పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Sub Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="2">
+                                </div>
+                            </div>
+                            <!-- Minor Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">చిన్న పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Minor Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="7">
+                                    <input type="text" maxlength="1" value="7">
+                                </div>
+                            </div>
+                            <!-- Group Sub Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">సామూహిక ఉప పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Group Sub Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <!-- Sub Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">ఉప పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Sub Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="2">
+                                </div>
+                            </div>
+                            <!-- Detailed Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">సవివరమైన పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="">
+                                    <input type="text" maxlength="1" value="">
+                                    <input type="text" maxlength="1" value="">
+                                </div>
+                            </div>
+                            <!-- Sub Detailed Head -->
+                            <div
+                                style="border-bottom: 1px solid black; padding: 3px 0; display: flex; justify-content: space-between; align-items: center;">
+                                <div style="display: flex; flex-direction: column; line-height: 1.2;">
+                                    <span style="font-size: 0.65rem; font-weight: bold;">ఉప సవివరమైన పద్దు</span>
+                                    <span style="font-size: 0.6rem;">Sub Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="">
+                                    <input type="text" maxlength="1" value="">
+                                    <input type="text" maxlength="1" value="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="border-bottom: 1px solid black; margin: 5px 0;"></div>
+
+                <div
+                    style="margin-top: 5px; padding: 5px 0; font-size: 0.7rem; display: flex; gap: 20px; align-items: center; white-space: nowrap; overflow: hidden;">
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <span style="font-weight: 600;">Non-plan=N / Plan=P:</span>
+                        <div class="form-box"><input type="text" maxlength="1"></div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <span style="font-weight: 600;">Charged=C / Voted=V:</span>
+                        <div class="form-box"><input type="text" maxlength="1"></div>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 5px;">
+                        <span style="font-weight: 600;">Contingency Fund MH / Service Major Head:</span>
+                        <div class="form-box"><input type="text" maxlength="1" value="2"><input type="text"
+                                maxlength="1" value="2"><input type="text" maxlength="1" value="2"><input type="text"
+                                maxlength="1" value="5"></div>
+                    </div>
+                </div>
+
+                <div style="border-top: 1px solid black; margin: 5px 0;"></div>
+
+                <div
+                    style="margin-top: 3px; padding: 8px 0; font-size: 0.85rem; display: flex; justify-content: space-between; align-items: center;">
+                    <div
+                        style="flex: 1; display: flex; justify-content: center; border-right: 1px solid #000; padding: 0 10px;">
+                        <span style="font-weight: bold; margin-right: 10px; white-space: nowrap;">Gross Rs.</span>
+                        <div style="display: flex; align-items: center;">
+                            <input id="grossAmount" class="dotted-field" style="text-align: left;">
+                            <span style="font-weight: bold; margin-left: 2px;">/-</span>
+                        </div>
+                    </div>
+                    <div
+                        style="flex: 1; display: flex; justify-content: center; border-right: 1px solid #000; padding: 0 10px;">
+                        <span style="font-weight: bold; margin-right: 10px; white-space: nowrap;">Deductions Rs.</span>
+                        <div style="display: flex; align-items: center;">
+                            <input id="deductions" class="dotted-field" style="text-align: left;" readonly>
+                            <span style="font-weight: bold; margin-left: 2px;">/-</span>
+                        </div>
+                    </div>
+                    <div style="flex: 1; display: flex; justify-content: center; padding: 0 10px;">
+                        <span style="font-weight: bold; margin-right: 10px; white-space: nowrap;">Net Rs.</span>
+                        <input id="netAmount" class="dotted-field" style="width: 130px; text-align: right;">
+                    </div>
+                </div>
+                <div style="border-top: 1px solid black; margin-bottom: 5px;"></div>
+
+                <div style="margin-top: 10px; font-size: 0.75rem; line-height: 2.5;">
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px;">
+                        <span style="white-space: nowrap;">ఈ బిల్లు మొత్తాన్ని రూ!!</span>
+                        <input id="netAmountDisplay" class="dotted-field" style="flex: 0.3; margin: 0 10px;">
+                        <span style="white-space: nowrap;">(అక్షరాల్లో</span>
+                        <input class="dotted-field grantAmountWords" style="flex: 0.7; marginLeft: 10px;" readonly>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px;">
+                        <input class="dotted-field grantAmountWordsContinued" style="flex: 1;" readonly>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px;">
+                        <input class="dotted-field" style="flex: 0.3; margin-right: 10px;">
+                        <span style="white-space: nowrap;">రూపాయలు మాత్రమే)</span>
+                        <input class="dotted-field" style="flex: 0.5; margin: 0 9px;">
+                        <span style="white-space: nowrap;">ఈ నగదు/ చెక్కు / డ్రాప్టు / లాతా ఆమ/ సర్దు</span>
+                    </div>
+                    <div style="margin-bottom: 10px;">
+                        <span style="white-space: nowrap;">బాటు ద్వారా చెల్లించండి.</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-end; marginTop: 20px;">
+                        <span style="white-space: nowrap;">పైకము ముట్టినది.</span>
+                        <div style="text-align: center; width: 200px;">
+                            <div style="border-bottom: 1px dashed #000; margin-bottom: 5px; height: 20px;"></div>
+                            <div style="font-weight: bold;">డ్రా చేసే అధికారి</div>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-top: 20px;">
+                        <span style="white-space: nowrap;">డ్రా చేసే అధికారి</span>
+                        <input class="dotted-field" style="flex: 1; margin-left: 10px;">
+                    </div>
+                    <hr style="border: none; border-top: 1px solid black; margin-top: 15px;">
+                </div>
+
+                <div style="padding: 5px; margin-top: 8px;">
+                    <div style="text-align: center; font-weight: bold; font-size: 0.75rem; margin-bottom: 15px;">
+                        FOR USE IN TREASURY/PAY & ACCOUNTS OFFICE ONLY
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px; font-size: 0.7rem;">
+                        <span style="white-space: nowrap;">Pay Rs.</span>
+                        <input class="dotted-field" style="flex: 0.3; margin: 0 10px;">
+                        <span style="white-space: nowrap;">(Rupees</span>
+                        <input class="dotted-field" style="flex: 0.7; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px; font-size: 0.7rem;">
+                        <input class="dotted-field" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px; font-size: 0.7rem;">
+                        <span style="white-space: nowrap;">only) by Cash / Cheque / Draft / Account Credit as under and
+                            Rs</span>
+                        <input class="dotted-field" style="flex: 1; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 10px; font-size: 0.7rem;">
+                        <span style="white-space: nowrap;">(Rupees</span>
+                        <input class="dotted-field" style="flex: 1; margin: 0 10px;">
+                        <span style="white-space: nowrap;">only) by adjustment.</span>
+                    </div>
+                    <div style="padding-left: 15%; font-size: 0.65rem; margin-top: 15px;">
+                        <div style="display: flex; align-items: flex-end; margin-bottom: 10px;">
+                            <span style="white-space: nowrap; margin-right: 10px;">1.</span>
+                            <span style="white-space: nowrap;">Rs.</span>
+                            <input class="dotted-field" style="min-width: 150px; margin: 0 10px;">
+                            <span style="white-space: nowrap;">by transfer credit to the S.B. Accounts of the employees
+                                (As per Annexure - I).</span>
+                        </div>
+                        <div style="display: flex; align-items: flex-end; margin-bottom: 10px;">
+                            <span style="white-space: nowrap; margin-right: 10px;">2.</span>
+                            <span style="white-space: nowrap;">Rs.</span>
+                            <input class="dotted-field" style="min-width: 150px; margin: 0 10px;">
+                            <span style="white-space: nowrap;">by transfer credit to the D.D.O. Account towards
+                                non-government deductions.</span>
+                        </div>
+                    </div>
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 20px;">
+                        <div
+                            style="width: 65px; height: 65px; border: 1px solid black; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.55rem; text-align: center;">
+                            NBST /<br>Bank<br>Seal
+                        </div>
+                        <div style="font-size: 0.75rem; font-weight: bold; text-align: center; min-width: 250px;">
+                            <div style="border-bottom: 1px dashed #000; margin-bottom: 5px; height: 30px;"></div>
+                            <div>Treasury Officer / Pay & Accounts Officer</div>
+                            <div>(P.T.O)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page 2 -->
+            <div class="paper-form page-break">
+                <div style="text-align: center; font-size: 1.2rem; font-weight: bold; margin-bottom: 15px;">2</div>
+                <div style="font-size: 0.95rem; line-height: 1.6;">
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px; white-space: nowrap;">
+                        <span style="margin-left: 50px;">నగదు రూపంలో / సి.డి. అకౌంట్ నెంబరు</span>
+                        <input class="dotted-field" style="flex: 1; min-width: 100px; margin: 0 10px;" value="24/CRT">
+                        <span>సర్దుబాటు ద్వారా చెల్లించే నిమిత్తం</span>
+                        <input class="dotted-field" style="flex: 1; min-width: 100px; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <input class="dotted-field" style="width: 150px; flex: none; margin-right: 10px;">
+                        <span style="white-space: nowrap;">(అధికారి)</span>
+                        <input class="dotted-field" style="flex: 1; margin: 0 10px;">
+                        <span style="white-space: nowrap;">నెంబరు గల తమ ఉత్తర్వులలో</span>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">(ప్రతి జతపరచడమైన)</span>
+                        <input class="dotted-field" style="flex: 1; margin: 0 10px;">
+                        <span style="white-space: nowrap;">కాలానికి సహాయక గ్రాంటుగా మంజూరు చేసిన</span>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">రూ.</span>
+                        <input id="grantAmountNumber" class="dotted-field" style="flex: 0.3; margin: 0 10px;">
+                        <span style="white-space: nowrap;">(అక్షరాలా</span>
+                        <input class="dotted-field grantAmountWords" style="flex: 0.7; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <input class="dotted-field grantAmountWordsContinued" style="flex: 1; margin-right: 10px;">
+                        <span style="white-space: nowrap;">రూపాయలు మాత్రమే) ముట్టినవి.</span>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: space-between; margin-top: 20px; align-items: flex-end;">
+                    <div style="font-size: 0.95rem; display: flex; align-items: flex-end;">
+                        <span style="white-space: nowrap; margin-right: 10px;">తేదీ</span>
+                        <input class="dotted-field" style="width: 200px;">
+                    </div>
+                    <div style="text-align: center; width: 250px;">
+                        <div style="font-size: 0.95rem; margin-bottom: 20px;">క్లెయిందారు సంతకం</div>
+                        <div style="font-size: 0.95rem; display: flex; align-items: flex-end; justify-content: center;">
+                            <span style="white-space: nowrap; margin-right: 10px;">హోదా</span>
+                            <input class="dotted-field" style="width: 200px;">
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 20px; border-top: 1px solid black; padding-top: 20px; font-size: 0.95rem; line-height: 1.6;">
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">రూ.</span>
+                        <input id="grantAmountNumber2" class="dotted-field" style="flex: 0.3; margin: 0 10px;">
+                        <span style="white-space: nowrap;">(అక్షరాలా</span>
+                        <input class="dotted-field grantAmountWords" style="flex: 0.7; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <input class="dotted-field grantAmountWordsContinued" style="flex: 1; margin-right: 10px;">
+                        <span style="white-space: nowrap;">రూపాయలు మాత్రమే)</span>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">గ్రాంటు మంజూరు పొందిన సంస్థ పేరు</span>
+                        <input class="dotted-field" style="flex: 1; margin-left: 10px;" value="APTWREI Society">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">సంస్థ బి.డి. అకౌంట్ నెంబరు</span>
+                        <input class="dotted-field" style="flex: 1; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">సహాయక గ్రాంటు స్వభావం, ఉద్దేశం గురించిన సంగ్రహ వివరాలు</span>
+                        <input class="dotted-field" style="flex: 1; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;"><input class="dotted-field"
+                            style="flex: 1;"></div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;"><input class="dotted-field"
+                            style="flex: 1;"></div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;"><input class="dotted-field"
+                            style="flex: 1;"></div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">మంజూరు చేసిన అధికారి పేరు</span>
+                        <input class="dotted-field" style="flex: 0.6; margin: 0 10px;">
+                        <span style="white-space: nowrap;">(హోదా)</span>
+                        <input class="dotted-field" style="flex: 0.4; margin-left: 10px;" value="Secretary">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">మంజూరు నెంబరు</span>
+                        <input class="dotted-field" style="flex: 0.5; margin: 0 10px;">
+                        <span style="white-space: nowrap;">తేదీ</span>
+                        <input class="dotted-field" style="flex: 0.5; margin-left: 10px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap;">మునుపటి గ్రాంటుకు సంబంధించి వినియోగ ధృవపత్రం అందిందా ?</span>
+                        <input class="dotted-field" style="flex: 1; margin-left: 10px;">
+                    </div>
+                    <div style="margin-bottom: 6px;">
+                        <span style="white-space: normal; line-height: 2;">గ్రాంటును స్వీకరించిన సంస్థ గ్రాంటుకు
+                            సంబంధించిన సాధారణ లేదా ప్రత్యేక షరతులను అంగీకరించిందా?</span>
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;">
+                        <span style="white-space: nowrap; margin-right: 10px;">ఆ మేరకు అవసరమైన ఒప్పంద పత్రాన్ని పొందడం
+                            జరిగిందా ?</span>
+                        <input class="dotted-field" style="flex: 1; min-width: 100px;">
+                    </div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;"><input class="dotted-field"
+                            style="flex: 1;"></div>
+                    <div style="display: flex; align-items: flex-end; margin-bottom: 6px;"><input class="dotted-field"
+                            style="flex: 1;"></div>
+                </div>
+
+                <div style="display: flex; justify-content: flex-end; margin-top: 20px; padding-right: 50px;">
+                    <div style="text-align: center; min-width: 150px;">
+                        <div style="border-top: 1px dashed #000; padding-top: 5px; font-size: 0.95rem;">డ్రా చేసే
+                            అధికారి</div>
+                    </div>
+                </div>
+
+                <div style="border-bottom: 1px solid #000; margin: 20px 0 10px 0;"></div>
+
+                <div style="margin-top: 15px; display: flex; justify-content: center;">
+                    <div style="position: relative; padding: 20px; width: 100%; max-width: 800px;">
+                        <div style="text-align: center; font-weight: bold; margin-bottom: 20px; font-size: 1rem;">
+                            బడ్జెట్ వివరాలు</div>
+                        <div style="font-size: 0.95rem; line-height: 2;">
+                            <!-- Row 1 -->
+                            <div style="display: flex; align-items: flex-end; margin-bottom: 8px;">
+                                <span style="min-width: 25px;">1.</span>
+                                <div style="flex: 1; display: flex; align-items: flex-end;">
+                                    <input id="budgetYear" class="dotted-field" style="width: 80px; margin-right: 10px;">
+                                    <span>సంవత్సరానికి బడ్జెట్ కేటాయింపు</span>
+                                </div>
+                                <span style="width: 40px; text-align: right; margin-right: 10px;">రూ.</span>
+                                <input id="budgetAllocation" class="dotted-field amount-field" style="width: 200px;">
+                            </div>
+                            <!-- Row 2 -->
+                            <div style="display: flex; align-items: flex-end; margin-bottom: 8px;">
+                                <span style="min-width: 25px;">2.</span>
+                                <div style="flex: 1; display: flex; align-items: flex-end;">
+                                    <span>ఈ బిల్లుతో సహా అయిన వ్యయం</span>
+                                    <input id="budgetExpendedDetail" class="dotted-field amount-field" style="width: 150px; margin-left: 10px;">
+                                </div>
+                                <span style="width: 40px; text-align: right; margin-right: 10px;">రూ.</span>
+                                <input id="budgetExpendedTotal" class="dotted-field amount-field" style="width: 200px;">
+                            </div>
+                            <!-- Row 3 -->
+                            <div style="display: flex; align-items: flex-end; margin-bottom: 8px;">
+                                <span style="min-width: 25px;">3.</span>
+                                <div style="flex: 1; display: flex; align-items: flex-end;">
+                                    <span>నిలవ</span>
+                                    <input id="budgetBalanceDetail" class="dotted-field amount-field" style="width: 150px; margin-left: 10px;">
+                                </div>
+                                <span style="width: 40px; text-align: right; margin-right: 10px;">రూ.</span>
+                                <input id="budgetBalanceTotal" class="dotted-field amount-field" style="width: 200px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    style="display: flex; justify-content: flex-end; margin-top: 30px; padding-right: 50px; margin-bottom: 20px;">
+                    <div style="text-align: center; min-width: 150px;">
+                        <div style="border-top: 1px dashed #000; padding-top: 5px; font-size: 0.95rem;">డ్రా చేసే
+                            అధికారి</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Treasury Challan -->
+            <div class="challan-paper">
+                <!-- Triplicate -->
+                <div class="challan-column"
+                    style="flex: 1; padding: 10px 15px; border-right: 1px dashed #000; position: relative;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.65rem; font-weight: bold;">
+                        <div style="text-align: center; flex: 1;">
+                            <div>ఆంధ్రప్రదేశ్ ప్రభుత్వము</div>
+                            <div>GOVERNMENT OF ANDHRA PRADESH</div>
+                        </div>
+                        <div style="text-align: right; white-space: nowrap; min-width: 90px;">
+                            <div>మూడవ ప్రతి / TRIPLICATE</div>
+                        </div>
+                    </div>
+                    <!-- Challan Content -->
+                    <div class="challan-content-box">
+                        <!-- Repeat for each column - will use JS to sync if needed, but for static we just define them -->
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-top: 10px; font-size: 0.7rem;">
+                            <div style="display: flex; gap: 5px;">
+                                <span style="font-weight: bold;">DTO/STO</span>
+                                <input class="dotted-field" style="width: 50px;">
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span>Treasury/PAO Code</span>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="7">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            style="display: flex; align-items: center; gap: 5px; margin-top: 15px; font-size: 0.75rem;">
+                            <div style="display: flex; flexDirection: column;">
+                                <span>ఖజానా చలాను</span>
+                                <span>Treasury Challan No.</span>
+                            </div>
+                            <input style="flex: 1; border: 1px solid #000; height: 24px; margin-left: 5px;">
+                        </div>
+                        <div style="border: 1px solid #000; margin-top: 10px;">
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">పెద్ద పద్దు</span>
+                                    <span>Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="8">
+                                    <input type="text" maxlength="1" value="4">
+                                    <input type="text" maxlength="1" value="4">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                            <!-- ... other head of accounts ... -->
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప పెద్ద పద్దు</span>
+                                    <span>Sub-Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">చిన్న పద్దు</span>
+                                    <span>Minor Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="6">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">సామూహిక ఉప పద్దు</span>
+                                    <span>Group Sub-Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప పద్దు</span>
+                                    <span>Sub-Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">సవివరమైన పద్దు</span>
+                                    <span>Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="2">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప సవివరమైన పద్దు</span>
+                                    <span>Sub-Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="1">
+                                </div>
+                            </div>
+                        </div>
+                        <div style="display: flex; border: 1px solid #000; border-top: none; font-size: 0.6rem;">
+                            <div
+                                style="flex: 1; border-right: 1px solid #000; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Non-plan=N<br>Plan=P:</span>
+                                <div class="form-box"><input type="text" maxlength="1"></div>
+                            </div>
+                            <div
+                                style="flex: 1; border-right: 1px solid #000; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Charged=C<br>Voted=V:</span>
+                                <div class="form-box"><input type="text" maxlength="1"></div>
+                            </div>
+                            <div style="flex: 2; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Contingency Fund MH/<br>Service Major Head</span>
+                                <div class="form-box"><input type="text" maxlength="1" value="2"><input type="text"
+                                        maxlength="1" value="2"><input type="text" maxlength="1" value="2"><input
+                                        type="text" maxlength="1" value="5"></div>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.75rem;">
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span style="font-weight: bold;">మొత్తం రూ. / Amount Rs</span>
+                                <div class="form-box challan-amount-digits">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                </div>
+                            </div>
+                            <div style="margin-top: 5px; display: flex; align-items: flex-end; gap: 5px;">
+                                <div
+                                    style="display: flex; flex-direction: column; min-width: 80px; font-size: 0.65rem;">
+                                    <span>అక్షరాలా రూ.</span>
+                                    <span>in words Rupees</span>
+                                </div>
+                                <textarea class="dotted-field" id="challanAmountWords"
+                                    style="flex: 1; color: #000; font-family: cursive; font-weight: bold; font-size: 0.7rem; border: none; border-bottom: 1px dotted #000; resize: none; overflow: hidden; height: 35px; background: transparent;"></textarea>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.7rem;">
+                            <div style="display: flex; flex-direction: column;">
+                                <span>జమచేయు వారి పేరు, చిరునామా</span>
+                                <span>Remitter's Name & Address</span>
+                            </div>
+                            <div style="text-align: center; margin-top: 5px;">
+                                <input class="dotted-field"
+                                    style="width: 90%; color: #000; font-family: cursive; font-weight: bold; text-align: center;"
+                                    value="Secretary, APTWREIS">
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.7rem;">
+                            <div style="display: flex; flex-direction: column;">
+                                <span>దేని నిమిత్తము పైకము జమచేయబడినది.</span>
+                                <span>Purpose for which the amount is deposited</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px; margin-top: 10px;">
+                                <span style="font-weight: bold;">DDO Code :</span>
+                                <input
+                                    style="flex: 1; border: 1px solid #000; padding: 2px 5px; color: #000; font-weight: bold; letter-spacing: 2px;"
+                                    value="2703-2403-002">
+                            </div>
+                            <div style="text-align: right; font-size: 0.6rem; margin-top: 2px;">Head of Account Verified
+                            </div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; padding: 5px 5px 5px; font-size: 0.65rem;">
+                            <div>
+                                <span>తేదీ</span><br>
+                                <span>Dated........................</span>
+                            </div>
+                            <div style="text-align: center;">
+                                <span>జమచేయు వారి సంతకం</span><br>
+                                <span>Signature of the Remitter</span>
+                            </div>
+                            <div style="text-align: right;">
+                                <br>
+                                <span>S.T.O/T.O</span>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; padding: 5px; font-size: 0.7rem; margin-top: 5px;">
+                            <div style="display: flex; align-items: flex-start; position: relative;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span>అక్షరాలా రూ. ముట్టినది</span>
+                                    <span>Received Rs.</span>
+                                </div>
+                                <div style="flex: 1; margin-left: 10px; position: relative;">
+                                    <input class="dotted-field"
+                                        style="width: 100%; color: #000; font-family: cursive; font-weight: bold; font-size: 1rem; margin-top: 5px;">
+                                </div>
+                            </div>
+                            <div style="display: flex; margin-top: 15px; font-size: 0.6rem;">
+                                <div style="flex: 1;">
+                                    <div>నగదు/డి.డి./ఖాతా జమ/చెక్కు నెం.</div>
+                                    <div>by Cash/D.D./Account Credit/Cheque No.....................</div>
+                                    <div style="display: flex; align-items: center; gap: 5px; margin-top: 5px;">
+                                        Bank Branch Code <input class="dotted-field" style="flex: 1;">
+                                    </div>
+                                </div>
+                                <div
+                                    style="display: flex; flex-direction: column; align-items: center; margin-left: 10px; gap: 5px;">
+                                    <div
+                                        style="text-align: center; font-size: 0.5rem; font-weight: bold; line-height: 1.2;">
+                                        ఎస్.టి.ఓ / బ్యాంకు మేనేజర్<br>S.T.O/ BANK MANAGER
+                                    </div>
+                                    <div
+                                        style="width: 45px; height: 45px; border: 1px solid #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 0.55rem;">
+                                        NBST /<br>Bank<br>Seal
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Duplicate -->
+                <div class="challan-column"
+                    style="flex: 1; padding: 10px 15px; border-right: 1px dashed #000; position: relative;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.65rem; font-weight: bold;">
+                        <div style="text-align: center; flex: 1;">
+                            <div>ఆంధ్రప్రదేశ్ ప్రభుత్వము</div>
+                            <div>GOVERNMENT OF ANDHRA PRADESH</div>
+                        </div>
+                        <div style="text-align: right; white-space: nowrap; min-width: 90px;">
+                            <div>రెండవ ప్రతి / DUPLICATE</div>
+                        </div>
+                    </div>
+                    <div class="challan-content-box">
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-top: 10px; font-size: 0.7rem;">
+                            <div style="display: flex; gap: 5px;">
+                                <span style="font-weight: bold;">DTO/STO</span>
+                                <input class="dotted-field" style="width: 50px;">
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span>Treasury/PAO Code</span>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="7">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            style="display: flex; align-items: center; gap: 5px; margin-top: 15px; font-size: 0.75rem;">
+                            <div style="display: flex; flexDirection: column;">
+                                <span>ఖజానా చలాను</span>
+                                <span>Treasury Challan No.</span>
+                            </div>
+                            <input style="flex: 1; border: 1px solid #000; height: 24px; margin-left: 5px;">
+                        </div>
+                        <div style="border: 1px solid #000; margin-top: 10px;">
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">పెద్ద పద్దు</span>
+                                    <span>Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="8">
+                                    <input type="text" maxlength="1" value="4">
+                                    <input type="text" maxlength="1" value="4">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప పెద్ద పద్దు</span>
+                                    <span>Sub-Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">చిన్న పద్దు</span>
+                                    <span>Minor Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="6">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">సామూహిక ఉప పద్దు</span>
+                                    <span>Group Sub-Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప పద్దు</span>
+                                    <span>Sub-Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">సవివరమైన పద్దు</span>
+                                    <span>Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="2">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప సవివరమైన పద్దు</span>
+                                    <span>Sub-Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="1">
+                                </div>
+                            </div>
+                        </div>
+                        <div style="display: flex; border: 1px solid #000; border-top: none; font-size: 0.6rem;">
+                            <div
+                                style="flex: 1; border-right: 1px solid #000; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Non-plan=N<br>Plan=P:</span>
+                                <div class="form-box"><input type="text" maxlength="1"></div>
+                            </div>
+                            <div
+                                style="flex: 1; border-right: 1px solid #000; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Charged=C<br>Voted=V:</span>
+                                <div class="form-box"><input type="text" maxlength="1"></div>
+                            </div>
+                            <div style="flex: 2; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Contingency Fund MH/<br>Service Major Head</span>
+                                <div class="form-box"><input type="text" maxlength="1" value="2"><input type="text"
+                                        maxlength="1" value="2"><input type="text" maxlength="1" value="2"><input
+                                        type="text" maxlength="1" value="5"></div>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.75rem;">
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span style="font-weight: bold;">మొత్తం రూ. / Amount Rs</span>
+                                <div class="form-box challan-amount-digits">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                </div>
+                            </div>
+                            <div style="margin-top: 5px; display: flex; align-items: flex-end; gap: 5px;">
+                                <div
+                                    style="display: flex; flex-direction: column; min-width: 80px; font-size: 0.65rem;">
+                                    <span>అక్షరాలా రూ.</span>
+                                    <span>in words Rupees</span>
+                                </div>
+                                <textarea class="dotted-field" id="challanAmountWordsDup"
+                                    style="flex: 1; color: #000; font-family: cursive; font-weight: bold; font-size: 0.7rem; border: none; border-bottom: 1px dotted #000; resize: none; overflow: hidden; height: 35px; background: transparent;"></textarea>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.7rem;">
+                            <div style="display: flex; flex-direction: column;">
+                                <span>జమచేయు వారి పేరు, చిరునామా</span>
+                                <span>Remitter's Name & Address</span>
+                            </div>
+                            <div style="text-align: center; margin-top: 5px;">
+                                <input class="dotted-field"
+                                    style="width: 90%; color: #000; font-family: cursive; font-weight: bold; text-align: center;"
+                                    value="Secretary, APTWREIS">
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.7rem;">
+                            <div style="display: flex; flex-direction: column;">
+                                <span>దేని నిమిత్తము పైకము జమచేయబడినది.</span>
+                                <span>Purpose for which the amount is deposited</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px; margin-top: 10px;">
+                                <span style="font-weight: bold;">DDO Code :</span>
+                                <input
+                                    style="flex: 1; border: 1px solid #000; padding: 2px 5px; color: #000; font-weight: bold; letter-spacing: 2px;"
+                                    value="2703-2403-002">
+                            </div>
+                            <div style="text-align: right; font-size: 0.6rem; margin-top: 2px;">Head of Account Verified
+                            </div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; padding: 5px 5px 5px; font-size: 0.65rem;">
+                            <div>
+                                <span>తేదీ</span><br>
+                                <span>Dated........................</span>
+                            </div>
+                            <div style="text-align: center;">
+                                <span>జమచేయు వారి సంతకం</span><br>
+                                <span>Signature of the Remitter</span>
+                            </div>
+                            <div style="text-align: right;">
+                                <br>
+                                <span>S.T.O/T.O</span>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; padding: 5px; font-size: 0.7rem; margin-top: 5px;">
+                            <div style="display: flex; align-items: flex-start; position: relative;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span>అక్షరాలా రూ. ముట్టినది</span>
+                                    <span>Received Rs.</span>
+                                </div>
+                                <div style="flex: 1; margin-left: 10px; position: relative;">
+                                    <input class="dotted-field"
+                                        style="width: 100%; color: #000; font-family: cursive; font-weight: bold; font-size: 1rem; margin-top: 5px;">
+                                </div>
+                            </div>
+                            <div style="display: flex; margin-top: 15px; font-size: 0.6rem;">
+                                <div style="flex: 1;">
+                                    <div>నగదు/డి.డి./ఖాతా జమ/చెక్కు నెం.</div>
+                                    <div>by Cash/D.D./Account Credit/Cheque No.....................</div>
+                                    <div style="display: flex; align-items: center; gap: 5px; margin-top: 5px;">
+                                        Bank Branch Code <input class="dotted-field" style="flex: 1;">
+                                    </div>
+                                </div>
+                                <div
+                                    style="display: flex; flex-direction: column; align-items: center; margin-left: 10px; gap: 5px;">
+                                    <div
+                                        style="text-align: center; font-size: 0.5rem; font-weight: bold; line-height: 1.2;">
+                                        ఎస్.టి.ఓ / బ్యాంకు మేనేజర్<br>S.T.O/ BANK MANAGER
+                                    </div>
+                                    <div
+                                        style="width: 45px; height: 45px; border: 1px solid #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 0.55rem;">
+                                        NBST /<br>Bank<br>Seal
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Original -->
+                <div class="challan-column" style="flex: 1; padding: 10px 15px; position: relative;">
+                    <div style="display: flex; justify-content: space-between; font-size: 0.65rem; font-weight: bold;">
+                        <div style="text-align: center; flex: 1;">
+                            <div>ఆంధ్రప్రదేశ్ ప్రభుత్వము</div>
+                            <div>GOVERNMENT OF ANDHRA PRADESH</div>
+                        </div>
+                        <div style="text-align: right; white-space: nowrap; min-width: 90px;">
+                            <div>అసలు ప్రతి / ORIGINAL</div>
+                        </div>
+                    </div>
+                    <div class="challan-content-box">
+                        <div
+                            style="display: flex; align-items: center; justify-content: space-between; margin-top: 10px; font-size: 0.7rem;">
+                            <div style="display: flex; gap: 5px;">
+                                <span style="font-weight: bold;">DTO/STO</span>
+                                <input class="dotted-field" style="width: 50px;">
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span>Treasury/PAO Code</span>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="2">
+                                    <input type="text" maxlength="1" value="7">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            style="display: flex; align-items: center; gap: 5px; margin-top: 15px; font-size: 0.75rem;">
+                            <div style="display: flex; flexDirection: column;">
+                                <span>ఖజానా చలాను</span>
+                                <span>Treasury Challan No.</span>
+                            </div>
+                            <input style="flex: 1; border: 1px solid #000; height: 24px; margin-left: 5px;">
+                        </div>
+                        <div style="border: 1px solid #000; margin-top: 10px;">
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">పెద్ద పద్దు</span>
+                                    <span>Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="8">
+                                    <input type="text" maxlength="1" value="4">
+                                    <input type="text" maxlength="1" value="4">
+                                    <input type="text" maxlength="1" value="3">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప పెద్ద పద్దు</span>
+                                    <span>Sub-Major Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">చిన్న పద్దు</span>
+                                    <span>Minor Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="6">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">సామూహిక ఉప పద్దు</span>
+                                    <span>Group Sub-Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప పద్దు</span>
+                                    <span>Sub-Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="1">
+                                    <input type="text" maxlength="1" value="0">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px; border-bottom: 1px solid #000;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">సవివరమైన పద్దు</span>
+                                    <span>Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="2">
+                                </div>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; align-items: center; padding: 3px 5px;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span style="font-weight: bold;">ఉప సవివరమైన పద్దు</span>
+                                    <span>Sub-Detailed Head</span>
+                                </div>
+                                <div class="form-box">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="0">
+                                    <input type="text" maxlength="1" value="1">
+                                </div>
+                            </div>
+                        </div>
+                        <div style="display: flex; border: 1px solid #000; border-top: none; font-size: 0.6rem;">
+                            <div
+                                style="flex: 1; border-right: 1px solid #000; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Non-plan=N<br>Plan=P:</span>
+                                <div class="form-box"><input type="text" maxlength="1"></div>
+                            </div>
+                            <div
+                                style="flex: 1; border-right: 1px solid #000; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Charged=C<br>Voted=V:</span>
+                                <div class="form-box"><input type="text" maxlength="1"></div>
+                            </div>
+                            <div style="flex: 2; padding: 2px; display: flex; align-items: center; gap: 2px;">
+                                <span>Contingency Fund MH/<br>Service Major Head</span>
+                                <div class="form-box"><input type="text" maxlength="1" value="2"><input type="text"
+                                        maxlength="1" value="2"><input type="text" maxlength="1" value="2"><input
+                                        type="text" maxlength="1" value="5"></div>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.75rem;">
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span style="font-weight: bold;">మొత్తం రూ. / Amount Rs</span>
+                                <div class="form-box challan-amount-digits">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                    <input type="text" maxlength="1">
+                                </div>
+                            </div>
+                            <div style="margin-top: 5px; display: flex; align-items: flex-end; gap: 5px;">
+                                <div
+                                    style="display: flex; flex-direction: column; min-width: 80px; font-size: 0.65rem;">
+                                    <span>అక్షరాలా రూ.</span>
+                                    <span>in words Rupees</span>
+                                </div>
+                                <textarea class="dotted-field" id="challanAmountWordsOrig"
+                                    style="flex: 1; color: #000; font-family: cursive; font-weight: bold; font-size: 0.7rem; border: none; border-bottom: 1px dotted #000; resize: none; overflow: hidden; height: 35px; background: transparent;"></textarea>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.7rem;">
+                            <div style="display: flex; flex-direction: column;">
+                                <span>జమచేయు వారి పేరు, చిరునామా</span>
+                                <span>Remitter's Name & Address</span>
+                            </div>
+                            <div style="text-align: center; margin-top: 5px;">
+                                <input class="dotted-field"
+                                    style="width: 90%; color: #000; font-family: cursive; font-weight: bold; text-align: center;"
+                                    value="Secretary, APTWREIS">
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; border-top: none; padding: 5px; font-size: 0.7rem;">
+                            <div style="display: flex; flex-direction: column;">
+                                <span>దేని నిమిత్తము పైకము జమచేయబడినది.</span>
+                                <span>Purpose for which the amount is deposited</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px; margin-top: 10px;">
+                                <span style="font-weight: bold;">DDO Code :</span>
+                                <input
+                                    style="flex: 1; border: 1px solid #000; padding: 2px 5px; color: #000; font-weight: bold; letter-spacing: 2px;"
+                                    value="2703-2403-002">
+                            </div>
+                            <div style="text-align: right; font-size: 0.6rem; margin-top: 2px;">Head of Account Verified
+                            </div>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; padding: 5px 5px 5px; font-size: 0.65rem;">
+                            <div>
+                                <span>తేదీ</span><br>
+                                <span>Dated........................</span>
+                            </div>
+                            <div style="text-align: center;">
+                                <span>జమచేయు వారి సంతకం</span><br>
+                                <span>Signature of the Remitter</span>
+                            </div>
+                            <div style="text-align: right;">
+                                <br>
+                                <span>S.T.O/T.O</span>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid #000; padding: 5px; font-size: 0.7rem; margin-top: 5px;">
+                            <div style="display: flex; align-items: flex-start; position: relative;">
+                                <div style="display: flex; flex-direction: column; font-size: 0.65rem;">
+                                    <span>అక్షరాలా రూ. ముట్టినది</span>
+                                    <span>Received Rs.</span>
+                                </div>
+                                <div style="flex: 1; margin-left: 10px; position: relative;">
+                                    <input class="dotted-field"
+                                        style="width: 100%; color: #000; font-family: cursive; font-weight: bold; font-size: 1rem; margin-top: 5px;">
+                                </div>
+                            </div>
+                            <div style="display: flex; margin-top: 15px; font-size: 0.6rem;">
+                                <div style="flex: 1;">
+                                    <div>నగదు/డి.డి./ఖాతా జమ/చెక్కు నెం.</div>
+                                    <div>by Cash/D.D./Account Credit/Cheque No.....................</div>
+                                    <div style="display: flex; align-items: center; gap: 5px; margin-top: 5px;">
+                                        Bank Branch Code <input class="dotted-field" style="flex: 1;">
+                                    </div>
+                                </div>
+                                <div
+                                    style="display: flex; flex-direction: column; align-items: center; margin-left: 10px; gap: 5px;">
+                                    <div
+                                        style="text-align: center; font-size: 0.5rem; font-weight: bold; lineHeight: 1.2;">
+                                        ఎస్.టి.ఓ / బ్యాంకు మేనేజర్<br>S.T.O/ BANK MANAGER
+                                    </div>
+                                    <div
+                                        style="width: 45px; height: 45px; border: 1px solid #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 0.55rem;">
+                                        NBST /<br>Bank<br>Seal
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

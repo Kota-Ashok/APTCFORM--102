@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Design Tokens */
+  --primary: #1e40af;
+  --bg-page: #f0f2f5;
+  --bg-card: #ffffff;
+  --paper-bg: #fffcf9;
+  --paper-border: #94a3b8;
+  --paper-ink: #111827;
+  --form-accent: #dc2626;
+  --dotted-line: #64748b;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Noto Sans Telugu', sans-serif;
+  background-color: var(--bg-page);
+  color: var(--paper-ink);
+  line-height: 1.5;
+}
+
+.app-layout {
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.no-print {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  max-width: 1200px;
+  margin: 0 auto 20px;
+}
+
+.print-btn {
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: none;
+  background: #10b981;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: auto;
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2);
+}
+
+.paper-form {
+  background: var(--paper-bg);
+  border: 1px solid var(--paper-border);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 12mm 15mm;
+  color: var(--paper-ink);
+  font-family: 'Times New Roman', 'Noto Sans Telugu', serif;
+  position: relative;
+  width: 210mm;
+  margin: 20px auto;
+  line-height: 1.4;
+  box-sizing: border-box;
+}
+
+.challan-paper {
+  background: var(--paper-bg);
+  border: 1px solid var(--paper-border);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  color: var(--paper-ink);
+  font-family: 'Times New Roman', 'Noto Sans Telugu', serif;
+  width: 350mm;
+  margin: 20px auto;
+  box-sizing: border-box;
+  display: flex;
+}
+
+.dotted-field {
+  border: none;
+  border-bottom: 1px dotted #000;
+  display: inline-block;
+  padding: 0 5px;
+  color: #000;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  background: transparent;
+}
+
+.dotted-field:focus {
+  outline: none;
+  border-bottom-style: solid;
+  border-bottom-color: var(--primary);
+}
+
+.form-box {
+  display: flex;
+  border: 1px solid #000;
+  background: white;
+}
+
+.form-box input {
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-right: 1px solid #000;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+  background: transparent;
+  padding: 0;
+}
+
+.form-box input:last-child {
+  border-right: none;
+}
+
+.multi-page-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+@page portrait_page {
+  size: A4 portrait;
+  margin: 0mm !important;
+}
+
+@page landscape_page {
+  size: A4 landscape;
+  margin: 0mm !important;
+}
+
+@media print {
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .app-layout {
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  .paper-form {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto !important;
+    width: 210mm !important;
+    padding: 15mm 12mm 8mm !important;
+    page-break-after: always;
+    page-break-inside: avoid;
+    zoom: 0.92;
+    page: portrait_page;
+  }
+
+  .challan-paper {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto !important;
+    width: 350mm !important;
+    height: 250mm !important;
+    page-break-after: always;
+    page-break-inside: avoid;
+    zoom: 0.8;
+    padding-top: 15mm !important;
+    padding-left: 10mm !important;
+    page: landscape_page;
+  }
+
+  .multi-page-container {
+    gap: 0 !important;
+  }
+}
